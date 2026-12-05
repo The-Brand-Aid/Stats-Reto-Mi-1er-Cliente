@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Progreso · Reto Mi Primer Cliente · Método Trueno</title>
+<link rel="icon" href="__FAV__">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c10;--card:#14152b;--card2:#1b1d3a;--pur:#6564db;--vio:#8a69fe;--lime:#b0e04f;--txt:#e4e6f2;--mut:#a3a7bd;--dim:#6f748a;--line:#2a2a6e;--rose:#ff7d8d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#2a2a6e66,transparent),radial-gradient(900px 500px at 0% 40%,#6564db22,transparent),var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif}
+h1,h2,h3,.dis{font-family:Unbounded,Inter,sans-serif;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+header img{height:54px;width:auto;display:block}
+.btns{display:flex;gap:8px;flex-wrap:wrap}.live{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:var(--card)}.live.ok{color:var(--lime);border-color:#b0e04f66}.mine{background:linear-gradient(135deg,#6564db55,var(--card));border:1px solid var(--vio);border-radius:14px;padding:14px 18px;margin-bottom:14px;font-weight:600;box-shadow:0 0 26px #8a69fe44}.mine b{color:var(--lime);font-family:Unbounded}.m.me{border-color:#fff;box-shadow:0 0 30px #8a69fe99}
+button,select,input,textarea{font:inherit;color:var(--txt)}
+.btn{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;font-weight:600;font-size:13px}
+.btn:hover{border-color:var(--vio)}.btn.pri{background:linear-gradient(135deg,var(--pur),var(--vio));border:0;box-shadow:0 0 22px #6564db66}
+.btn.lime{background:var(--lime);color:#0b0c10;border:0}
+.hero{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 60px #6564db44;margin-bottom:26px}
+.hero img{display:block;width:100%;height:auto}
+.sec{margin:34px 0 14px;display:flex;align-items:center;gap:10px}.sec h2{font-size:clamp(16px,2.6vw,22px);letter-spacing:.5px}
+.sec:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.g{display:grid;gap:12px}.kpis{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.kpi{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:14px;padding:14px;position:relative;overflow:hidden}
+.kpi b{display:block;font:800 clamp(24px,4vw,34px) Unbounded;color:var(--lime);text-shadow:0 0 18px #b0e04f55}
+.kpi span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+.kpi:after{content:"⚡";position:absolute;right:8px;top:4px;opacity:.12;font-size:42px}
+.lv{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.lvc{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}.lvc b{font:800 26px Unbounded;color:#fff}.lvc small{display:block;color:var(--mut)}
+.bar{height:8px;background:#0b0c10;border-radius:9px;overflow:hidden;border:1px solid var(--line)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pur),var(--lime));box-shadow:0 0 10px var(--lime);transition:width .6s}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.tools select,.tools input{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.cards{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.m{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;transition:.2s}
+.m:hover{border-color:var(--vio);box-shadow:0 0 28px #8a69fe44;transform:translateY(-2px)}
+.m.top{border-color:var(--lime);box-shadow:0 0 24px #b0e04f33}
+.rk{position:absolute;right:14px;top:12px;font:800 13px Unbounded;color:var(--dim)}.top .rk{color:var(--lime)}
+.mh{display:flex;gap:12px;align-items:center}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 15px Unbounded;background:linear-gradient(135deg,var(--pur),var(--vio));border:2px solid var(--lime);flex:none}
+.mh a{color:#fff;text-decoration:none;font-weight:600}.mh a:hover{color:var(--lime)}
+.badge{display:inline-block;margin-top:3px;padding:2px 10px;border-radius:99px;font:600 11px Unbounded;border:1px solid currentColor}
+.b0{color:var(--dim)}.b1{color:#ffd84d}.b2{color:#62d6ff}.b3{color:var(--vio)}.b4{color:var(--lime);box-shadow:0 0 14px #b0e04f66}
+.xp{margin:12px 0 4px;display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.xp b{color:var(--lime);font-family:Unbounded}
+.dots{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;margin:12px 0}
+.d{aspect-ratio:1;border-radius:5px;background:#0b0c10;border:1px solid var(--line);font-size:8px;display:grid;place-items:center;color:var(--dim)}
+.d.on{background:var(--lime);border-color:var(--lime);color:#0b0c10;box-shadow:0 0 8px #b0e04f88}.d.act{background:#6564db55;border-color:var(--vio)}
+.d.mile{outline:1px dashed var(--vio);outline-offset:1px}.d:hover{border-color:#fff}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.chip{background:#0b0c1099;border:1px solid var(--line);border-radius:10px;padding:6px 2px}.chip b{display:block;font:800 15px Unbounded;color:#fff}.chip span{font-size:10px;color:var(--mut);text-transform:uppercase}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.tabs{display:flex;gap:8px;margin-bottom:14px}.tab{padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:none;cursor:pointer;font-weight:600}.tab.on{background:var(--pur);border-color:var(--pur)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}
+.f input[type=number],.f select,.f textarea,.q select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.f textarea{min-height:70px;grid-column:1/-1;resize:vertical}
+.ck{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;color:var(--txt);font-size:14px;margin:0}
+.ck input{accent-color:var(--lime);width:18px;height:18px}
+.q{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.hint{color:var(--dim);font-size:12px;margin-top:10px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:var(--lime);color:#0b0c10;font-weight:700;padding:10px 18px;border-radius:12px;transition:.3s;z-index:9}#toast.s{transform:translate(-50%,0)}
+footer{text-align:center;color:var(--dim);font-size:12px;padding:30px 0}
+@media(max-width:560px){header img{height:44px}.dots{grid-template-columns:repeat(10,1fr)}}
+</style></head><body><div class="wrap">
+<header><img src="__LOGO__" alt="Método Trueno"><div class="btns"><span class="live" id="live">Conectando…</span></div></header>
+<div class="hero"><img src="__HERO__" alt="Reto 30 días: Mi Primer Cliente"></div>
+
+<div class="sec"><h2>⚡ Poder del Olimpo</h2></div>
+<div class="g kpis" id="kpis"></div>
+<div class="sec"><h2>👑 Niveles del reto</h2></div>
+<div class="g lv" id="lv"></div>
+<div class="sec"><h2>🎯 Tablero de metas colectivo</h2></div>
+<div class="g kpis" id="goals"></div>
+
+<div class="sec"><h2>🏛️ Panteón de participantes</h2></div>
+<div id="mine"></div><div class="tools"><select id="me"></select><input id="s" placeholder="Buscar participante…"><select id="o"><option value="xp">Ordenar: Poder (XP)</option><option value="rayos">Rayos</option><option value="streak">Racha</option><option value="lvl">Nivel Skool</option><option value="name">Nombre</option></select></div>
+<div class="g cards" id="cards"></div>
+
+<footer>⚡ Método Trueno · El Olimpo Creativo · Los datos se actualizan automáticamente.</footer></div>
+<div id="toast"></div>
+<script>
+const M=[["Yanina Ruiz Araoz","yanina-ruiz-araoz-7459"],["Anahi Zapata","anahi-zapata-6105"],["Daniel Zuna","daniel-zuna-4363"],["Abigail Montaño","abigail-montano-3524"],["Adriana Rojas","adriana-rojas-1544"],["Adriana Pacajes","adriana-pacajes-2179"],["Kiara Maylen Choquehuanca Laura","kiara-maylen-choquehuanca-laura-6051"],["Sofia Duran","sofia-duran-5439"],["Sergio Ariel Chavarria Rada","sergio-ariel-chavarria-rada-8243"],["Paola Isabel Torrico Barrero","paola-isabel-torrico-barrero-7157"],["Laura Peñaloza Chino","laura-penaloza-chino-7375"],["Fabio Andres Garate Jauregui","fabio-andres-garate-jauregui-6267"],["Erick Loayza","erick-loayza-1640"],["Tiago Morris","tiago-morris-2496"],["Stephany Miranda","stephany-miranda-1079"],["Julio Baldiviezo","julio-baldiviezo-8984"]].map((a,i)=>({id:i,name:a[0],url:`https://www.skool.com/@${a[1]}?g=metodo-trueno-8287`}));
+const KEY="trueno_reto_v1",LV=[["Mortal","b0",0,"🌱"],["Chispa","b1",7,"⚡"],["Relámpago","b2",14,"⚡⚡"],["Trueno","b3",21,"⚡⚡⚡"],["Leyenda del Olimpo","b4",30,"👑"]];
+const GN=["Contactos","Mensajes","Conversaciones","Reuniones","Propuestas","Clientes"],MILE=[7,14,21,30];
+let D={},me=-1;try{me=+localStorage.getItem("trueno_me");if(isNaN(me)||localStorage.getItem("trueno_me")===null)me=-1}catch(e){}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const log=(id,d)=>(D[id]||{})[d]||null;
+function st(m){const L=D[m.id]||{};let r=0,a=0,rep=0,lvl=0,g=[0,0,0,0,0,0],streak=0,cur=0;
+for(let d=1;d<=30;d++){const e=L[d];if(e&&e.t){r++;cur++;streak=Math.max(streak,cur)}else cur=0;
+if(e){if(e.a)a++;rep+=+e.r||0;lvl=Math.max(lvl,+e.l||0);for(let k=0;k<6;k++)g[k]=Math.max(g[k],+(e.g||[])[k]||0)}}
+const lv=[...LV].reverse().find(x=>r>=x[2]),xp=r*10+a*2+rep+lvl*5+g[1]+g[2]*3+g[3]*8+g[4]*12+g[5]*50;
+return{r,a,rep,lvl,g,streak,lv,xp}}
+function render(){const S=M.map(m=>({m,s:st(m)}));
+const tot=k=>S.reduce((a,x)=>a+x.s[k],0),gt=k=>S.reduce((a,x)=>a+x.s.g[k],0);
+const act=S.filter(x=>x.s.r>0).length;
+$("kpis").innerHTML=[[M.length,"Participantes"],[tot("r"),"Rayos totales"],[Math.round(tot("r")/(M.length*30)*100)+"%","Completitud global"],[act,"Con al menos 1 rayo"],[Math.max(...S.map(x=>x.s.streak)),"Mejor racha"],[tot("rep"),"Respuestas a comentarios"]].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("");
+$("lv").innerHTML=LV.map((l,i)=>{const n=S.filter(x=>x.s.lv[0]===l[0]).length;return`<div class="lvc"><span class="badge ${l[1]}">${l[3]} ${l[0]}</span><b>${n}</b><small>${l[2]?l[2]+" rayos para alcanzarlo":"Aún sin rayos suficientes"}</small><div class="bar" style="margin-top:8px"><i style="width:${n/M.length*100}%"></i></div></div>`}).join("");
+$("goals").innerHTML=GN.map((n,k)=>`<div class="kpi"><b>${gt(k)}</b><span>${n}</span></div>`).join("");
+const rk={};[...S].sort((a,b)=>b.s.xp-a.s.xp).forEach((x,i)=>rk[x.m.id]=i+1);
+const q=$("s").value.toLowerCase(),o=$("o").value;
+let L=S.filter(x=>x.m.name.toLowerCase().includes(q));
+L.sort((a,b)=>o==="name"?a.m.name.localeCompare(b.m.name):o==="lvl"?b.s.lvl-a.s.lvl:o==="streak"?b.s.streak-a.s.streak:o==="rayos"?b.s.r-a.s.r:b.s.xp-a.s.xp);
+$("cards").innerHTML=L.map((x,i)=>{const{m,s}=x,Lg=D[m.id]||{},ini=m.name.split(" ").slice(0,2).map(w=>w[0]).join("").toUpperCase(),nx=LV.find(l=>l[2]>s.r),pct=Math.min(100,s.r/30*100);
+let dots="";for(let d=1;d<=30;d++){const e=Lg[d];dots+=`<div class="d ${e&&e.t?"on":e&&e.a?"act":""} ${MILE.includes(d)?"mile":""}" title="Día ${d}">${d}</div>`}
+return`<div id="c${m.id}" class="m ${rk[m.id]<=3&&s.xp>0?"top":""} ${me===m.id?"me":""}"><span class="rk">#${rk[m.id]}</span><div class="mh"><div class="av">${esc(ini)}</div><div><a href="${m.url}" target="_blank" rel="noopener">${esc(m.name)}</a><br><span class="badge ${s.lv[1]}">${s.lv[3]} ${s.lv[0]}</span></div></div>
+<div class="xp"><span><b>${s.r}</b>/30 rayos ${nx?"· faltan "+(nx[2]-s.r)+" p/ "+nx[0]:""}</span><span><b>${s.xp}</b> XP</span></div><div class="bar"><i style="width:${pct}%"></i></div>
+<div class="dots">${dots}</div>
+<div class="chips"><div class="chip"><b>${s.streak}</b><span>Racha</span></div><div class="chip"><b>${s.a}</b><span>Activo</span></div><div class="chip"><b>${s.rep}</b><span>Resp.</span></div><div class="chip"><b>${s.lvl}</b><span>Skool Lv</span></div>
+<div class="chip"><b>${s.g[0]}</b><span>Contactos</span></div><div class="chip"><b>${s.g[2]}</b><span>Convers.</span></div><div class="chip"><b>${s.g[3]}</b><span>Reun.</span></div><div class="chip"><b>${s.g[5]}</b><span>Clientes</span></div></div></div>`}).join("")||'<div class="hint">Sin resultados.</div>';
+mineBox(S,rk)}
+function mineBox(S,rk){const x=S.find(y=>y.m.id===me);$("mine").innerHTML=x?`Tu posición: <b>#${rk[me]}</b> de ${M.length} · <b>${x.s.xp}</b> XP · ${x.s.lv[3]} ${x.s.lv[0]} · <b>${x.s.r}</b>/30 rayos`:"";$("mine").className=x?"mine":""}
+const fmt=d=>d.toLocaleString("es",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+async function pull(){try{const r=await fetch("datos.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const lm=r.headers.get("last-modified"),d=JSON.parse(await r.text());D=d&&typeof d==="object"?d:{};render();$("live").textContent="● En vivo · "+(lm?"actualizado "+fmt(new Date(lm)):"sincronizado "+fmt(new Date()));$("live").className="live ok"}catch(e){$("live").textContent="Esperando datos del reto…";$("live").className="live"}}
+$("me").innerHTML='<option value="-1">⚡ Encuentra tu perfil</option>'+M.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join("");$("me").value=me;
+$("me").onchange=()=>{me=+$("me").value;try{localStorage.setItem("trueno_me",me)}catch(e){}render();const c=$("c"+me);if(c)c.scrollIntoView({behavior:"smooth",block:"center"})};
+$("s").oninput=render;$("o").onchange=render;
+render();pull();setInterval(pull,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
+</script></body></html>
